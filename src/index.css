@@ -1,0 +1,68 @@
+@import "tailwindcss";
+
+:root {
+  --bg-blush: #f9eaea;
+  --bg-card: #fffafa;
+  --wine: #781115;
+  --wine-dark: #580b0e;
+  --gold: #bfa048;
+  --gold-light: #e7d9ad;
+  --text-main: #2d1819;
+}
+
+html {
+  scroll-behavior: smooth;
+}
+
+body {
+  font-family: 'Plus Jakarta Sans', system-ui, -apple-system, sans-serif;
+  background-color: var(--bg-blush);
+  color: var(--text-main);
+  margin: 0;
+  -webkit-font-smoothing: antialiased;
+}
+
+h1,
+h2,
+.font-serif-brand {
+  font-family: 'Cormorant Garamond', Georgia, serif;
+  text-wrap: balance;
+}
+
+.no-scrollbar::-webkit-scrollbar {
+  display: none;
+}
+
+.no-scrollbar {
+  -ms-overflow-style: none;
+  scrollbar-width: none;
+}
+
+.tabular-nums {
+  font-variant-numeric: tabular-nums;
+}
+
+@keyframes pop {
+  0% {
+    transform: scale(1);
+  }
+  50% {
+    transform: scale(1.2);
+  }
+  100% {
+    transform: scale(1);
+  }
+}
+
+.badge-pop {
+  animation: pop 0.25s cubic-bezier(0.16, 1, 0.3, 1);
+}
+
+@media (prefers-reduced-motion: reduce) {
+  html {
+    scroll-behavior: auto;
+  }
+  .badge-pop {
+    animation: none;
+  }
+}

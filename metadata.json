@@ -1,0 +1,6 @@
+{
+  "name": "Arel Beauty | Catálogo Detal y Mayor",
+  "description": "Catálogo de cosméticos, skincare y accesorios de Arel Beauty con precios al detal y al mayor desde 3 piezas iguales y pedidos directos por WhatsApp.",
+  "requestFramePermissions": [],
+  "majorCapabilities": ["MAJOR_CAPABILITY_SERVER_SIDE_GEMINI_API"]
+}
